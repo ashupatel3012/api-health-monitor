@@ -1,0 +1,27 @@
+{
+  "endpoints": [
+    {
+      "name": "User Auth API",
+      "url": "https://httpbin.org/status/200",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_seconds": 5
+    },
+    {
+      "name": "Payment Service",
+      "url": "https://httpbin.org/delay/1",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_seconds": 5
+    },
+    {
+      "name": "Notification Service",
+      "url": "https://httpbin.org/status/503",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_seconds": 5
+    }
+  ],
+  "poll_interval_seconds": 60,
+  "slow_response_threshold_ms": 1000
+}
